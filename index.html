@@ -2,35 +2,33 @@
 <html lang="ko"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>한국신용데이터 팀 인터뷰 답변 정리</title>
 <style>
-:root{--bg:#fff;--fg:#1b1b1f;--sub:#5d6470;--line:#dfe2e8;--soft:#f5f6f8;--bl:#0b3d91;--blsoft:#eaf1fc;--mk:#fff0a8;--chip:#eef2f7}
-@media (prefers-color-scheme:dark){:root{--bg:#17181c;--fg:#e9eaee;--sub:#a2a9b5;--line:#343944;--soft:#20232b;--bl:#86b2ff;--blsoft:#1b2740;--mk:#5a4d10;--chip:#262a33}}
+:root{--bg:#fff;--fg:#1b1b1f;--sub:#5d6470;--line:#dfe2e8;--soft:#f5f6f8;--bl:#0b3d91;--blsoft:#eaf1fc;--mk:#fff0a8}
+@media (prefers-color-scheme:dark){:root{--bg:#17181c;--fg:#e9eaee;--sub:#a2a9b5;--line:#343944;--soft:#20232b;--bl:#86b2ff;--blsoft:#1b2740;--mk:#5a4d10}}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.75 'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif;word-break:keep-all;overflow-wrap:anywhere}
-.wrap{max-width:1080px;margin:0 auto;padding:20px 16px 90px;display:grid;grid-template-columns:minmax(0,1fr) 236px;gap:22px;align-items:start}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.7 'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+.wrap{max-width:1120px;margin:0 auto;padding:20px 16px 90px;display:grid;grid-template-columns:minmax(0,1fr) 236px;gap:22px;align-items:start}
 main{min-width:0;grid-column:1;grid-row:1}
 h1{font-size:23px;margin:0 0 6px}
 h2{font-size:19px;margin:42px 0 10px;border-bottom:2px solid var(--fg);padding-bottom:6px;scroll-margin-top:12px}
-h3{font-size:16.5px;margin:0 0 6px}
+h3{font-size:16.5px;margin:0 0 10px}
 p{margin:6px 0}
 .sub{color:var(--sub);font-size:14px}
 table{border-collapse:collapse;width:100%;font-size:14.5px;margin:8px 0}
 td,th{border:1px solid var(--line);padding:7px 9px;vertical-align:top;text-align:left}
 th{background:var(--soft)}
 a{color:var(--bl)}
-ol,ul{margin:6px 0;padding-left:22px}
-.qa{border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:14px 0;scroll-margin-top:12px}
+ul{margin:6px 0;padding-left:22px}
+.qa{border:1px solid var(--line);border-radius:10px;padding:14px 16px 6px;margin:14px 0;scroll-margin-top:12px}
 .qa:target{border:2px solid var(--bl)}
-.keys{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px}
-.keys span{background:var(--chip);border-radius:99px;padding:1px 11px;font-size:13.5px}
-.a{border-left:3px solid var(--bl);padding:2px 0 2px 14px}
-.a p{margin:0 0 8px}
-.first{font-weight:700;color:var(--bl)}
-mark{background:var(--mk);color:inherit;padding:0 2px;border-radius:2px}
+.r{display:grid;grid-template-columns:150px minmax(0,1fr);gap:12px;padding:9px 0;border-top:1px solid var(--line);align-items:start}
+.k{font-weight:700;font-size:14.5px;line-height:1.45;background:var(--mk);border-radius:6px;padding:4px 8px}
+.r p{margin:0}
 .c{border-bottom:1px dashed var(--sub)}
 .tag{display:inline-block;font-size:12px;font-weight:normal;border:1px solid var(--line);border-radius:3px;padding:0 6px;margin-left:6px;color:var(--sub);vertical-align:middle;white-space:nowrap}
 .legend{background:var(--soft);border-radius:10px;padding:10px 14px;font-size:14px;margin:12px 0}
-aside{grid-column:2;grid-row:1;position:sticky;top:14px;max-height:calc(100vh - 28px);overflow:auto;border:1px solid var(--line);border-radius:12px;padding:12px 12px 16px;font-size:15px;line-height:1.45;background:var(--bg);counter-reset:n}
+.legend .k{display:inline-block;padding:0 8px}
+aside{grid-column:2;grid-row:1;position:sticky;top:14px;max-height:calc(100vh - 28px);overflow:auto;border:1px solid var(--line);border-radius:12px;padding:12px 12px 16px;font-size:15px;line-height:1.45;background:var(--bg)}
 aside b{display:block;margin:18px 0 8px;padding:6px 10px;border-radius:7px;background:var(--bl);color:var(--bg);font-size:14px;font-weight:700;counter-set:n 0}
 aside b:first-child{margin-top:0}
 aside b small{display:block;font-weight:400;font-size:12.5px;opacity:.85}
@@ -43,19 +41,19 @@ aside a.on::before{color:var(--bl)}
 @media (max-width:700px){
 .wrap{display:block}
 aside{position:static;max-height:none;margin:0 0 18px;columns:2;column-gap:14px}aside b{break-after:avoid}aside a{break-inside:avoid}
+.r{grid-template-columns:1fr;gap:5px}
+.k{justify-self:start}
 .float{display:block;position:fixed;right:14px;bottom:14px;background:var(--bl);color:#fff;padding:8px 16px;border-radius:99px;text-decoration:none;font-size:14px}
 }
 @media print{.wrap{display:block}aside,.float{display:none}body{font-size:13px}.qa{page-break-inside:avoid}}
 </style></head><body>
 <div class="wrap">
-
 <aside id="toc">
 <b>준비</b>
 <a href="#top">일정과 참고 자료</a>
 <b>팀워크 &amp; 리더십<small>16:30 · 팀장, PM</small></b>
 <a href="#a1">자기소개</a>
 <a href="#a2">몰입한 프로젝트</a>
-<a href="#a3">40% → 3% 기준</a>
 <a href="#a4">아쉬웠던 경험</a>
 <a href="#a5">좋은 동료</a>
 <a href="#a6">협업 방식</a>
@@ -89,11 +87,9 @@ aside{position:static;max-height:none;margin:0 0 18px;columns:2;column-gap:14px}
 <a href="#c14">정보가 부족할 때</a>
 <a href="#c15">드릴 질문</a>
 </aside>
-
 <main>
 <h1 id="top">한국신용데이터 팀 인터뷰 답변 정리</h1>
 <p class="sub">양준영 · Product Manager · 2026년 12월 14일(월)</p>
-
 <h2>일정과 참고 자료</h2>
 <table>
 <tr><th style="width:24%">시간</th><th style="width:32%">세션</th><th>참석자</th></tr>
@@ -107,343 +103,257 @@ aside{position:static;max-height:none;margin:0 0 18px;columns:2;column-gap:14px}
 <li>인터뷰 가이드: <a href="https://cashnote.kr/%ec%9d%b8%ed%84%b0%eb%b7%b0-%ea%b0%80%ec%9d%b4%eb%93%9c_%ed%9b%84%eb%b3%b4%ec%9e%90/">cashnote.kr 인터뷰 가이드(후보자)</a></li>
 </ul>
 <div class="legend">
-<span class="first">파란 굵은 문장</span>은 그 답에서 가장 중요한 문장입니다. <mark>노란 표시</mark>는 답을 줄여 말할 때 남는 핵심 구절이라, 파란 문장과 노란 부분만 이어 읽으면 답의 요약이 됩니다. 질문 아래 둥근 칸은 답의 순서입니다. <span class="c">점선 밑줄</span>은 확인이 필요한 문장입니다.<br>
+왼쪽 <span class="k">노란 칸</span>은 오른쪽 문단의 키워드입니다. 노란 칸만 위에서 아래로 읽으면 그 답의 순서가 됩니다. <span class="c">점선 밑줄</span>은 확인이 필요한 문장입니다.<br>
 질문 옆 표시: <span class="tag">안내</span> 인터뷰 가이드에 나온 질문 · <span class="tag">랩업</span> 12월 2일 랩업 미팅에서 받은 질문 · <span class="tag">예상</span> 준비한 예상 질문
 </div>
 
-<h2 id="s1">1. 팀워크 &amp; 리더십 (16:30)</h2>
+<h2>1. 팀워크 &amp; 리더십 (16:30)</h2>
 
 <div class="qa" id="a1">
 <h3>자기소개를 부탁드립니다.</h3>
-<div class="keys"><span>세무 실무 5년 6개월</span><span>더존 WEHAGO</span><span>스타트업에서 PM</span><span>스마트푸드 데이터</span><span>최근 원천세 · 연말정산 · 경정청구</span><span>총 15년</span></div>
-<div class="a">
-<p class="first">안녕하세요, 양준영입니다. 세무·회계 실무에서 시작해 15년 동안 세무 규칙을 제품으로 옮기는 일을 해 왔습니다.</p>
-<p>처음에는 <mark>세무사사무실에서 기장과 신고를 했고</mark>, KD운송그룹 재무관리팀과 고덕그린에너지 경영관리팀에서 결산과 회계를 맡았습니다. <mark>실무는 5년 6개월</mark>입니다.</p>
-<p>그 뒤 더존비즈온에서 연락을 받아 WEHAGO 설계 일을 시작했습니다. 설치형 Smart A를 클라우드로 옮기는 일이었습니다. <mark>기획이나 개발 협업은 처음이었지만 Smart A를 현업에서 써 온 경험을 보고 뽑아 주셨고</mark>, 5년 가까이 부가세 신고와 정산 프로그램을 기획했습니다.</p>
-<p>큰 조직에서는 하나를 결정하고 만드는 데 시간이 오래 걸렸습니다. <mark>더 빠르게 만들어 보고 싶어서 스타트업인 세친구로 옮겼습니다</mark>. 환경은 넉넉하지 않았지만 하나씩 만들어 내는 속도가 좋았고, 개발자들과 직접 일하면서 <mark>이때부터 PM으로</mark> 일했습니다. 이후 스마트푸드에서 음식점 장부와 매출 데이터를 다뤘는데, 데이터를 밖에서 가져오는 일이 가장 어려웠습니다.</p>
-<p>최근에는 지엔터프라이즈 비즈넵에서 <mark>원천세 신고와 연말정산, 경정청구 콘솔을 맡아 왔습니다</mark>. 신고에 필요한 자료를 사용자가 직접 준다는 점이 가장 큰 매력이었고, 그 점을 살려 신고 업무를 만들었습니다.</p>
-</div>
+<div class="r"><div class="k">한 줄 소개</div><p>안녕하세요, 양준영입니다. 세무·회계 실무에서 시작해 15년 동안 세무 규칙을 제품으로 옮기는 일을 해 왔습니다.</p></div>
+<div class="r"><div class="k">실무 5년 6개월</div><p>처음에는 세무사사무실에서 기장과 신고를 했고, KD운송그룹 재무관리팀과 고덕그린에너지 경영관리팀에서 결산과 회계를 맡았습니다. 실무는 5년 6개월입니다.</p></div>
+<div class="r"><div class="k">더존 · Smart A 경험</div><p>그 뒤 더존비즈온에 입사해 WEHAGO 설계를 맡았습니다. 설치형 Smart A를 클라우드로 옮기는 일이었습니다. 기획이나 개발 협업은 처음이었지만 Smart A를 현업에서 써 온 경험을 보고 뽑아 주셨고, 5년 가까이 부가세 신고와 정산 프로그램을 기획했습니다.</p></div>
+<div class="r"><div class="k">스타트업 · PM 시작</div><p>큰 조직에서는 하나를 결정하고 만드는 데 시간이 오래 걸렸습니다. 더 빠르게 만들어 보고 싶어서 스타트업인 세친구로 옮겼습니다. 환경은 넉넉하지 않았지만 하나씩 만들어 내는 속도가 좋았고, 개발자들과 직접 일하면서 이때부터 PM으로 일했습니다.</p></div>
+<div class="r"><div class="k">스마트푸드 · 데이터</div><p>이후 스마트푸드에서 음식점 장부와 매출 데이터를 다뤘는데, 데이터를 밖에서 가져오는 일이 가장 어려웠습니다.</p></div>
+<div class="r"><div class="k">최근 · 신고 업무</div><p>최근에는 지엔터프라이즈 비즈넵에서 원천세 신고와 연말정산, 경정청구 콘솔을 맡아 왔습니다.</p></div>
+<div class="r"><div class="k">캐시노트의 매력</div><p>캐시노트에는 사장님의 통장, 카드, 홈택스 자료가 이미 한곳에 모여 있습니다. 데이터를 가져오는 일이 늘 가장 어려웠던 저에게는 그 점이 가장 큰 매력이어서 지원했습니다.</p></div>
 </div>
 
 <div class="qa" id="a2">
 <h3>가장 몰입했던 프로젝트에서 어떤 문제를 풀었고, 본인의 역할은 무엇이었습니까? <span class="tag">안내</span></h3>
-<div class="keys"><span>없던 것을 새로 만듦</span><span>실무자 불편 → 기능</span><span>주간 미팅에서 나온 3가지</span><span>전자신고 대기열</span><span>40%→3%</span><span>내 역할</span></div>
-<div class="a">
-<p class="first">저는 이미 있는 것을 고치는 일보다 없던 것을 새로 만드는 일을 주로 해 왔습니다.</p>
-<p>방식은 늘 비슷합니다. 실제로 쓰는 실무자분들이 <mark>어디서 막히는지, 무엇이 불편한지를 먼저 듣고</mark> 정리합니다. 그다음 그것을 기능으로 만들거나 자동으로 처리되게 바꿉니다.</p>
-<p>최근 맡았던 경정청구 콘솔에서는 회계법인 팀장님들과 매주 만나 불편한 점을 들었습니다. 거기서 재계산 누락 알림, 전자신고 대기열, 환급계좌 검증이 나왔습니다.</p>
-<p>대표적인 것이 전자신고 대기열입니다. 홈택스는 <mark>계정 하나에 동시 접속이 한 건</mark>만 됩니다. 여러 담당자가 같은 계정으로 신고하다 보니 신고가 튕겼고, 다시 넣다가 두 번 들어갈 위험이 있었습니다. <mark>같은 계정은 순서대로, 다른 계정은 동시에</mark> 처리되도록 대기열을 설계했습니다. 백엔드 2명, 프론트 1명과 7월부터 9월까지 진행했고, <mark>신고 실패율이 40%에서 3%로</mark> 내려갔습니다.</p>
-<p>제 역할은 문제를 정리하고, 구조를 설계하고, <mark>개발 전에 빠진 조건을 찾아 채우는 것</mark>이었습니다. 처리 중에 작업이 멈추면 누가 어떻게 푸는지가 기획서에 빠져 있었는데, 개발을 시작하기 전에 찾아서 보완했습니다.</p>
-</div>
-</div>
-
-<div class="qa" id="a3">
-<h3>신고 실패율 40%에서 3%는 어떤 기준입니까? 어떻게 낮췄고, 어떻게 확인했습니까? <span class="tag">예상</span></h3>
-<div class="keys"><span>기준</span><span>원인: 같은 계정 동시 접속</span><span>계정별로 한 건씩</span><span>응답 없으면 사람이 확인</span><span>남은 3%</span></div>
-<div class="a">
-<p class="first"><span class="c">전자신고를 제출한 건 가운데 접수되지 않고 실패한 건의 비율입니다. 대기열을 적용하기 전과 적용한 뒤를 콘솔에 남은 제출 기록으로 비교했습니다.</span></p>
-<p>실패한 건은 대부분 <mark>같은 홈택스 계정에 두 사람이 동시에 접속</mark>해서 생겼습니다. 신고 파일에 계정이 고정되어 있어서 계정을 바꿔 넣을 수도 없었습니다. 그래서 같은 계정의 신고는 <mark>순서대로 한 건씩</mark> 나가게 했습니다.</p>
-<p>응답이 없는 제출은 자동으로 다시 넣지 않고 <mark>담당자가 확인한 뒤에</mark> 풀도록 했습니다. 다시 넣다가 두 번 신고될 수 있기 때문입니다.</p>
-<p><span class="c">남은 3%는 홈택스 응답이 늦는 경우처럼 대기열로는 막을 수 없는 건입니다.</span></p>
-</div>
+<div class="r"><div class="k">일하는 방식</div><p>저는 이미 있는 것을 고치는 일보다 없던 것을 새로 만드는 일을 주로 해 왔습니다. 실제로 쓰는 실무자분들이 어디서 막히는지, 무엇이 불편한지를 먼저 듣고, 그것을 기능으로 만들거나 자동으로 처리되게 바꿉니다.</p></div>
+<div class="r"><div class="k">주간 미팅에서 나온 3가지</div><p>최근 맡았던 경정청구 콘솔에서는 회계법인 팀장님들과 매주 만나 불편한 점을 들었습니다. 거기서 재계산 누락 알림, 전자신고 대기열, 환급계좌 검증이 나왔습니다.</p></div>
+<div class="r"><div class="k">대표 사례 · 문제</div><p>대표적인 것이 전자신고 대기열입니다. 홈택스는 계정 하나에 동시 접속이 한 건만 됩니다. 여러 담당자가 같은 계정으로 신고하다 보니 신고가 튕겼고, 다시 넣다가 두 번 들어갈 위험이 있었습니다.</p></div>
+<div class="r"><div class="k">해결</div><p>같은 계정은 순서대로, 다른 계정은 동시에 처리되도록 대기열을 설계했습니다. 백엔드 2명, 프론트 1명과 7월부터 9월까지 진행했고, 적용한 뒤 같은 계정 충돌로 신고가 튕기는 일이 줄었습니다.</p></div>
+<div class="r"><div class="k">내 역할</div><p>제 역할은 문제를 정리하고, 구조를 설계하고, 개발 전에 빠진 조건을 찾아 채우는 것이었습니다. 처리 중에 작업이 멈추면 누가 어떻게 푸는지가 기획서에 빠져 있었는데, 개발을 시작하기 전에 찾아서 보완했습니다.</p></div>
 </div>
 
 <div class="qa" id="a4">
 <h3>가장 아쉬웠던 경험에서 무엇을 배웠고, 이후 무엇을 다르게 했습니까? <span class="tag">안내</span></h3>
-<div class="keys"><span>연말정산 첫 시즌</span><span>1인 연말정산이 목표</span><span>내가 범위를 넓힘</span><span>데이터 문제 → 원래 목표로</span><span>동료들이 힘들었음</span><span>직접 돌려 보고 넣음</span></div>
-<div class="a">
-<p>연말정산 기능을 처음 만들 때입니다. 처음 목표는 본인이 간소화 자료를 올리면 <mark>본인 한 사람의 연말정산</mark>을 해 주는 것이었습니다.</p>
-<p>진행하던 중 더존에 있는 사업장 데이터도 API로 가져올 수 있다는 이야기가 나왔고, <mark>제가 그 대상까지 범위를 넓혔습니다</mark>. 실제로는 가져온 데이터에 문제가 많아 쓸 수 없었습니다. 범위를 넓히면서 계산해야 할 경우도 크게 늘었는데, 미리 정해 둔 예외 밖의 경우가 들어오면 처리하지 못했습니다. 결국 <mark>처음 목표로 돌아왔습니다</mark>.</p>
-<p>그 과정에서 일정이 빠듯해졌고 함께한 동료들이 많이 힘들었습니다. <mark>제 욕심으로 범위를 넓힌 것</mark>이 가장 아쉽습니다.</p>
-<p class="first">그 뒤로는 다른 팀이 가능하다고 한 것도 제가 직접 데이터를 넣어 돌려 보고, 납득한 뒤에 범위에 넣습니다.</p>
-<p>지금은 AI로 먼저 돌려 볼 수 있어서 이 확인이 훨씬 빨라졌습니다.</p>
-</div>
+<div class="r"><div class="k">처음 목표</div><p>연말정산 기능을 처음 만들 때입니다. 처음 목표는 본인이 간소화 자료를 올리면 본인 한 사람의 연말정산을 해 주는 것이었습니다.</p></div>
+<div class="r"><div class="k">범위를 넓힘</div><p>진행하던 중 데이터 쪽에서 더존에 있는 사업장 데이터도 API로 가져올 수 있다는 이야기를 들었습니다. 가능성이 보였고 주변에서도 해 보면 좋겠다고 해서, 제가 그 대상까지 범위를 넓혔습니다.</p></div>
+<div class="r"><div class="k">결과</div><p>실제로는 가져온 데이터에 문제가 많아 쓸 수 없었습니다. 계산해야 할 경우도 크게 늘었는데, 미리 정해 둔 예외 밖의 경우가 들어오면 처리하지 못했습니다. 결국 처음 목표로 돌아왔고, 그 과정에서 일정이 빠듯해져 동료들이 많이 힘들었습니다.</p></div>
+<div class="r"><div class="k">아쉬운 점</div><p>욕심도 있었지만, 그때 PM인 제가 직접 따져 보고 안 되는 것은 안 된다고 판단했어야 했는데 그러지 못한 것이 가장 아쉽습니다.</p></div>
+<div class="r"><div class="k">그 뒤 달라진 것</div><p>그 뒤로는 다른 팀이 가능하다고 한 것도 제가 직접 데이터를 넣어 돌려 보고, 납득한 뒤에 범위에 넣습니다. 지금은 AI로 먼저 돌려 볼 수 있어서 이 확인이 훨씬 빨라졌습니다.</p></div>
 </div>
 
 <div class="qa" id="a5">
 <h3>본인이 생각하는 좋은 동료는 어떤 사람입니까? <span class="tag">안내</span></h3>
-<div class="keys"><span>적히지 않은 경우까지 확인</span><span>더존 은행 코드</span><span>카카오뱅크</span><span>기획서 수정 · 팀장과 재무팀 공유</span><span>연말정산 부양가족</span><span>나도 그렇게</span></div>
-<div class="a">
-<p class="first">문서에 적힌 것만 확인하지 않고, 적히지 않은 경우까지 스스로 확인하는 사람입니다.</p>
-<p>더존에서 정산을 기획할 때 저는 기존 은행 코드 기준으로 기획서를 썼습니다. 한 개발자분이 변경된 은행 코드가 있다는 것을 <mark>직접 찾아 적용하고 검증까지 마친 뒤</mark> 알려 주셨습니다. 새 코드에는 카카오뱅크처럼 새로 생긴 은행이 들어 있었습니다. 설명이 납득되어 <mark>기획서를 고쳤고</mark>, 일정과 다른 영향을 확인한 뒤 팀장과 재무팀에 공유해 새 코드로 정했습니다.</p>
-<p>연말정산을 만들 때도 제가 정리한 필수 항목 밖에서 <mark>부양가족 정보가 비는 경우</mark>를 개발자분들이 먼저 찾아 주셨습니다.</p>
-<p><span class="c">저도 제안을 받으면 근거를 확인하고, 맞으면 바로 기획을 고치고, 영향받는 분들께 먼저 알립니다.</span></p>
-</div>
+<div class="r"><div class="k">적히지 않은 경우까지 확인</div><p>문서에 적힌 것만 확인하지 않고, 적히지 않은 경우까지 스스로 확인하는 사람입니다.</p></div>
+<div class="r"><div class="k">더존 은행 코드</div><p>더존에서 정산을 기획할 때 저는 기존 은행 코드 기준으로 기획서를 썼습니다. 한 개발자분이 변경된 은행 코드가 있다는 것을 직접 찾아 적용하고 검증까지 마친 뒤 알려 주셨습니다. 새 코드에는 카카오뱅크처럼 새로 생긴 은행이 들어 있었습니다.</p></div>
+<div class="r"><div class="k">기획서 수정 · 공유</div><p>설명이 납득되어 기획서를 고쳤고, 일정과 다른 영향을 확인한 뒤 팀장과 재무팀에 공유해 새 코드로 정했습니다.</p></div>
+<div class="r"><div class="k">연말정산 부양가족</div><p>연말정산을 만들 때도 제가 정리한 필수 항목 밖에서 부양가족 정보가 비는 경우를 개발자분들이 먼저 찾아 주셨습니다.</p></div>
+<div class="r"><div class="k">나도 그렇게</div><p><span class="c">저도 제안을 받으면 근거를 확인하고, 맞으면 바로 기획을 고치고, 영향받는 분들께 먼저 알립니다.</span></p></div>
 </div>
 
 <div class="qa" id="a6">
 <h3>좋은 협업은 어떤 모습입니까? 평소 어떻게 협업합니까? <span class="tag">안내</span></h3>
-<div class="keys"><span>협업 상대 둘</span><span>제품 쪽 PM: 스프린트 전 회의</span><span>변수 공유 · 기한 정해 검토</span><span>회계법인: 매주 회의</span><span>배포 전날 확인 · 배포 후 알림</span></div>
-<div class="a">
-<p class="first">최근 맡았던 것은 회계법인이 쓰는 내부 콘솔이라 협업 상대가 둘이었습니다.</p>
-<p>하나는 사장님이 쓰는 앱을 맡은 제품 쪽 PM들입니다. 콘솔만 고친다고 끝나지 않고 앱과 이어져 있어서, <mark>2주 스프린트를 시작하기 전에 PM 회의</mark>를 했습니다. 다음 스프린트에 무엇을 할지, 그 때문에 앱 쪽에 생길 수 있는 변수가 무엇인지 공유하고 <mark>기한을 정해 검토를 요청</mark>했습니다. 이상이 없다는 답을 받은 뒤에 스프린트에 넣었습니다.</p>
-<p>다른 하나는 콘솔을 쓰는 회계법인입니다. 팀장단과 매주 만나 지난주 요청 가운데 <mark>한 것과 못 한 것, 언제까지 할지, 다음 주에 할 것</mark>을 공유했습니다. 배포 전날 다시 확인하고, 배포되면 바로 알려 드렸습니다.</p>
-</div>
+<div class="r"><div class="k">협업 상대 둘</div><p>최근 맡았던 것은 회계법인이 쓰는 내부 콘솔이라 협업 상대가 둘이었습니다. 사장님이 쓰는 앱을 맡은 제품 쪽 PM들과, 콘솔을 쓰는 회계법인입니다.</p></div>
+<div class="r"><div class="k">제품 쪽 PM · 스프린트 전 회의</div><p>콘솔만 고친다고 끝나지 않고 앱과 이어져 있어서, 2주 스프린트를 시작하기 전에 PM 회의를 했습니다.</p></div>
+<div class="r"><div class="k">변수 공유 · 기한 정해 검토</div><p>다음 스프린트에 무엇을 할지, 그 때문에 앱 쪽에 생길 수 있는 변수가 무엇인지 공유하고 기한을 정해 검토를 요청했습니다. 이상이 없다는 답을 받은 뒤에 스프린트에 넣었습니다.</p></div>
+<div class="r"><div class="k">회계법인 · 매주 회의</div><p>회계법인 팀장단과는 매주 만나 지난주 요청 가운데 한 것과 못 한 것, 언제까지 할지, 다음 주에 할 것을 공유했습니다.</p></div>
+<div class="r"><div class="k">배포 전날 확인 · 배포 후 알림</div><p>배포 전날 다시 확인하고, 배포되면 바로 알려 드렸습니다.</p></div>
 </div>
 
 <div class="qa" id="a7">
 <h3>PM으로서 팀을 어떻게 이끕니까?</h3>
-<div class="keys"><span>다음 할 일을 미리 알게</span><span>한 스프린트 앞서 기획</span><span>배포 순서: 5일 전 · 전날 · 15분</span><span>결정은 내가, 스크럼에서 공유</span></div>
-<div class="a">
-<p class="first"><span class="c">팀이 다음에 무엇을 할지 미리 알 수 있게 하는 데 가장 신경을 씁니다.</span></p>
-<p>개발팀이 이번 스프린트를 구현하는 동안 저는 <mark>다음 스프린트 기획을 끝내고</mark> 범위와 일정을 먼저 협의했습니다.</p>
-<p>배포는 순서를 문서로 정해 두었습니다. <mark>5일 전에 대상을 확정하고, 전날 코드를 동결하고, 배포 직후 15분 동안 확인</mark>한 뒤 문제가 있으면 되돌릴지 판단했습니다.</p>
-<p>결정은 PM인 제가 하고, 내용은 매주 스크럼에서 다른 PM들과 공유했습니다.</p>
-</div>
+<div class="r"><div class="k">다음 할 일을 미리 알게</div><p><span class="c">팀이 다음에 무엇을 할지 미리 알 수 있게 하는 데 가장 신경을 씁니다.</span></p></div>
+<div class="r"><div class="k">한 스프린트 앞서 기획</div><p>개발팀이 이번 스프린트를 구현하는 동안 저는 다음 스프린트 기획을 끝내고 범위와 일정을 먼저 협의했습니다.</p></div>
+<div class="r"><div class="k">배포 순서</div><p>배포는 순서를 문서로 정해 두었습니다. 5일 전에 대상을 확정하고, 전날 코드를 동결하고, 배포 직후 15분 동안 확인한 뒤 문제가 있으면 되돌릴지 판단했습니다.</p></div>
+<div class="r"><div class="k">결정과 공유</div><p>결정은 PM인 제가 하고, 내용은 매주 스크럼에서 다른 PM들과 공유했습니다.</p></div>
 </div>
 
 <div class="qa" id="a8">
 <h3>업무에서 AI로 어떤 문제를 풀었고, 어떻게 개선했으며, 그 안에서 본인은 무엇을 했습니까? <span class="tag">안내</span></h3>
-<div class="keys"><span>달라진 것 둘: 조사 · 프로토타입</span><span>오류 700건</span><span>AI에 문서·코드 읽힘</span><span>묶기 → 150건</span><span>세무사 ↔ 개발자 바꿔 쓰기</span><span>PRD → 티켓 도구</span></div>
-<div class="a">
-<p>AI를 쓰면서 PM으로서 달라진 것은 두 가지입니다. 조사와 벤치마킹을 넓고 빠르게 하게 됐고, 방향을 <mark>프로토타입으로 바로 만들어 직접 눌러 보며 확인</mark>하게 됐습니다. 그 결과 PRD가 더 구체적이 되고, 개발 전에 기존 코드와 부딪히는 곳을 먼저 확인합니다.</p>
-<p class="first">사례를 하나 말씀드리겠습니다. 올해 5월 말 경정청구 콘솔을 맡았을 때 베타 배포 뒤 쌓인 오류가 약 700건이었습니다.</p>
-<p>새 기능보다 이것부터 풀어야 한다고 판단했습니다. 먼저 콘솔 문서와 코드를 AI에 읽혀 시스템을 이해시켰습니다. 그다음 오류를 <mark>업무 단계와 원인이 비슷한 것끼리 묶게</mark> 했고, 공수가 작아 바로 고칠 수 있는 것부터 처리해 <mark>150건 정도로 줄였습니다</mark>.</p>
-<p>남은 건은 개발자가 바로 고칠 수 있는 것과 세무 지식이 필요한 것으로 나눴습니다. 세무 판단이 필요한 건은 개발 용어로 적힌 내용을 <mark>세무사가 이해할 수 있는 질문으로 바꿔 전달</mark>하고, 받은 답을 개발자가 바로 작업할 수 있는 요건으로 다시 정리했습니다. 이 묶기와 바꿔 쓰기에 AI를 썼고, <mark>무엇을 먼저 풀지와 전달하는 문장은 제가 확인</mark>했습니다.</p>
-<p>그 뒤에는 이 방식을 도구로 만들었습니다. PRD를 넣으면 관련 코드 위치를 찾아 분석한 내용과 프로토타입을 붙여 <mark>지라 티켓 초안</mark>을 만듭니다. 담당자 배정은 사람이 합니다. 개발자가 착수 전에 코드를 파악하는 시간이 줄었습니다.</p>
-</div>
+<div class="r"><div class="k">달라진 것 둘</div><p>AI를 쓰면서 PM으로서 달라진 것은 두 가지입니다. 조사와 벤치마킹을 넓고 빠르게 하게 됐고, 방향을 프로토타입으로 바로 만들어 직접 눌러 보며 확인하게 됐습니다.</p></div>
+<div class="r"><div class="k">사례 · 오류 700건</div><p>사례를 하나 말씀드리겠습니다. 올해 5월 말 경정청구 콘솔을 맡았을 때 베타 배포 뒤 쌓인 오류가 약 700건이었습니다. 새 기능보다 이것부터 풀어야 한다고 판단했습니다.</p></div>
+<div class="r"><div class="k">AI에 읽히고 묶음 → 150건</div><p>먼저 콘솔 문서와 코드를 AI에 읽혀 시스템을 이해시켰습니다. 그다음 오류를 업무 단계와 원인이 비슷한 것끼리 묶게 했고, 공수가 작아 바로 고칠 수 있는 것부터 처리해 150건 정도로 줄였습니다.</p></div>
+<div class="r"><div class="k">세무사 ↔ 개발자 바꿔 쓰기</div><p>남은 건은 개발자가 바로 고칠 수 있는 것과 세무 지식이 필요한 것으로 나눴습니다. 세무 판단이 필요한 건은 개발 용어로 적힌 내용을 세무사가 이해할 수 있는 질문으로 바꿔 전달하고, 받은 답을 개발자가 바로 작업할 수 있는 요건으로 다시 정리했습니다.</p></div>
+<div class="r"><div class="k">내가 한 것</div><p>묶기와 바꿔 쓰기에 AI를 썼고, 무엇을 먼저 풀지와 전달하는 문장은 제가 확인했습니다.</p></div>
+<div class="r"><div class="k">PRD → 티켓 도구</div><p>그 뒤에는 이 방식을 도구로 만들었습니다. PRD를 넣으면 관련 코드 위치를 찾아 분석한 내용과 프로토타입을 붙여 지라 티켓 초안을 만듭니다. 담당자 배정은 사람이 합니다. 개발자가 착수 전에 코드를 파악하는 시간이 줄었습니다.</p></div>
 </div>
 
 <div class="qa" id="a9">
 <h3>AI를 쓰면서 겪은 시행착오는 무엇입니까?</h3>
-<div class="keys"><span>매번 다른 답</span><span>① 규칙·양식을 파일로</span><span>② 확인도 맡김: '확인 필요'</span><span>③ 반복되는 일만 자동화</span></div>
-<div class="a">
-<p class="first">가장 큰 시행착오는 같은 일을 시켜도 매번 조금씩 다른 답이 나온다는 것이었습니다.</p>
-<p>처음에는 그때마다 말로 다시 시키고 끝났는지 확인하느라, 줄인 시간을 다시 썼습니다.</p>
-<p>그래서 세 가지를 바꿨습니다. 첫째, 반복하는 일은 <mark>규칙과 양식을 파일로 고정</mark>했습니다. PRD 초안은 스킬 파일로 쓰고, 티켓은 정해 둔 양식으로 나옵니다. 둘째, 확인하는 일도 맡겼습니다. <mark>근거를 대지 못하면 '확인 필요'로 남기게</mark> 하고, 다른 AI가 다시 검토합니다. 셋째, 모든 일을 자동화하지 않습니다. 자동화하는 데도, 문제가 생겼을 때 고치는 데도 사람 시간이 들기 때문에 <mark>반복되는 일만 도구로</mark> 만듭니다.</p>
-<p><span class="c">이렇게 한 뒤로 결과가 일정해졌고 제가 다시 묻는 횟수가 줄었습니다.</span></p>
-</div>
+<div class="r"><div class="k">매번 다른 답</div><p>가장 큰 시행착오는 같은 일을 시켜도 매번 조금씩 다른 답이 나온다는 것이었습니다. 처음에는 그때마다 말로 다시 시키고 끝났는지 확인하느라, 줄인 시간을 다시 썼습니다.</p></div>
+<div class="r"><div class="k">① 규칙 · 양식을 파일로</div><p>반복하는 일은 규칙과 양식을 파일로 고정했습니다. PRD 초안은 스킬 파일로 쓰고, 티켓은 정해 둔 양식으로 나옵니다.</p></div>
+<div class="r"><div class="k">② 확인도 맡김</div><p>확인하는 일도 맡겼습니다. 근거를 대지 못하면 '확인 필요'로 남기게 하고, 다른 AI가 다시 검토합니다.</p></div>
+<div class="r"><div class="k">③ 반복되는 일만 자동화</div><p>모든 일을 자동화하지 않습니다. 자동화하는 데도, 문제가 생겼을 때 고치는 데도 사람 시간이 들기 때문에 반복되는 일만 도구로 만듭니다.</p></div>
+<div class="r"><div class="k">결과</div><p><span class="c">이렇게 한 뒤로 결과가 일정해졌고 제가 다시 묻는 횟수가 줄었습니다.</span></p></div>
 </div>
 
 <div class="qa" id="a10">
 <h3>AI가 만든 결과를 어떻게 검증하고, 어디까지 믿고 맡깁니까? <span class="tag">안내</span></h3>
-<div class="keys"><span>되돌릴 수 있는 일은 맡김</span><span>근거 없으면 '확인 필요'</span><span>다른 AI로 재검토</span><span>지적도 원문 대조</span><span>규칙 확정 · 배포 · 공지는 내가</span></div>
-<div class="a">
-<p class="first">분류, 초안 작성, 비교처럼 되돌릴 수 있는 일은 AI에 맡깁니다.</p>
-<p>결과에는 코드 위치나 원문 같은 근거를 붙이게 하고, <mark>근거가 없으면 '확인 필요'로</mark> 남기게 합니다. 기획서는 만든 AI와 다른 AI로 한 번 더 검토합니다.</p>
-<p>AI의 지적도 그대로 받지 않습니다. 표만 보고 본문에 있는 예외를 놓친 지적은 <mark>원문과 대조한 뒤 반영하지 않았습니다</mark>.</p>
-<p><mark>세무 규칙 확정, 배포와 롤백 여부, 외부로 나가는 공지 발송은 제가 판단</mark>합니다.</p>
-</div>
+<div class="r"><div class="k">되돌릴 수 있는 일은 맡김</div><p>분류, 초안 작성, 비교처럼 되돌릴 수 있는 일은 AI에 맡깁니다.</p></div>
+<div class="r"><div class="k">근거 · 다른 AI로 재검토</div><p>결과에는 코드 위치나 원문 같은 근거를 붙이게 하고, 근거가 없으면 '확인 필요'로 남기게 합니다. 기획서는 만든 AI와 다른 AI로 한 번 더 검토합니다.</p></div>
+<div class="r"><div class="k">지적도 원문 대조</div><p>AI의 지적도 그대로 받지 않습니다. 표만 보고 본문에 있는 예외를 놓친 지적은 원문과 대조한 뒤 반영하지 않았습니다.</p></div>
+<div class="r"><div class="k">내가 판단하는 것</div><p>세무 규칙 확정, 배포와 롤백 여부, 외부로 나가는 공지 발송은 제가 판단합니다.</p></div>
 </div>
 
 <div class="qa" id="a11">
 <h3>앞으로 AI가 PM 직무를 어떻게 바꿀 것이라고 생각합니까? <span class="tag">안내</span></h3>
-<div class="keys"><span>직접 만들어 보고 확인</span><span>프로토타입 · 코드와 기획서 대조</span><span>자동화에도 시간이 듦</span><span>무엇을 풀지 정하는 판단</span></div>
-<div class="a">
-<p class="first">PM이 직접 만들어 보고 확인하는 일이 늘어날 것이라고 생각합니다.</p>
-<p>저도 예전에는 기획서를 쓰고 개발을 기다렸는데, 지금은 <mark>프로토타입을 직접 만들어 눌러 보고</mark> 코드와 기획서를 미리 맞춰 봅니다.</p>
-<p>다만 AI로 줄어든 시간만큼, 그것을 자동화하고 문제가 생겼을 때 고치는 시간이 새로 듭니다. 그래서 <mark>무엇을 먼저 풀지, 무엇을 자동화할지, 어디까지 할지를 정하는 판단</mark>이 더 중요해진다고 봅니다.</p>
-</div>
+<div class="r"><div class="k">직접 만들어 보고 확인</div><p>PM이 직접 만들어 보고 확인하는 일이 늘어날 것이라고 생각합니다. 저도 예전에는 기획서를 쓰고 개발을 기다렸는데, 지금은 프로토타입을 직접 만들어 눌러 보고 코드와 기획서를 미리 맞춰 봅니다.</p></div>
+<div class="r"><div class="k">자동화에도 시간이 듦</div><p>다만 AI로 줄어든 시간만큼, 그것을 자동화하고 문제가 생겼을 때 고치는 시간이 새로 듭니다.</p></div>
+<div class="r"><div class="k">판단이 더 중요</div><p>그래서 무엇을 먼저 풀지, 무엇을 자동화할지, 어디까지 할지를 정하는 판단이 더 중요해진다고 봅니다.</p></div>
 </div>
 
 <div class="qa" id="a12">
 <h3>드릴 질문</h3>
-<div class="a"><p><span class="c">AI서비스팀과 비즈솔루션팀이 세금 서비스에서 어떻게 나눠 일하고 계신지 궁금합니다.</span></p></div>
+<div class="r"><div class="k">두 팀의 역할</div><p><span class="c">AI서비스팀과 비즈솔루션팀이 세금 서비스에서 어떻게 나눠 일하고 계신지 궁금합니다.</span></p></div>
 </div>
 
-<h2 id="s2">2. 문화적 적합성 · CEO (17:30)</h2>
+<h2>2. 문화적 적합성 · CEO (17:30)</h2>
 
 <div class="qa" id="b1">
 <h3>왜 캐시노트에서 일하고 싶습니까?</h3>
-<div class="keys"><span>계속 사장님 세금·장부</span><span>세친구 · 스마트푸드 · 경정청구</span><span>최근은 내부 프로그램</span><span>사장님이 직접 쓰는 서비스</span><span>자료가 한곳에</span></div>
-<div class="a">
-<p class="first">저는 세무사사무실에서 일을 시작해서 지금까지 계속 소상공인 사장님들의 세금과 장부 쪽 일을 해 왔습니다.</p>
-<p>세친구에서 자동장부를 기획했고, 스마트푸드에서는 음식점 매출 관리 서비스를 했고, 최근까지 경정청구 콘솔을 맡았습니다.</p>
-<p>최근에 한 일은 회계법인 담당자분들이 쓰는 내부 프로그램이었습니다. 그래서 <mark>사장님이 직접 쓰는 서비스를 다시 해 보고 싶었습니다</mark>.</p>
-<p>이번에 과제를 하면서 캐시노트 세금 홈을 자세히 들여다봤습니다. 사장님 <mark>통장, 카드, 홈택스 자료가 이미 한곳에 모여 있어서</mark> 세금 쪽에서 해 볼 수 있는 일이 많다고 느꼈습니다. 제가 해 온 일을 가장 잘 쓸 수 있는 곳이라고 생각해서 지원했습니다.</p>
-</div>
+<div class="r"><div class="k">계속 사장님 세금 · 장부</div><p>저는 세무사사무실에서 일을 시작해서 지금까지 계속 소상공인 사장님들의 세금과 장부 쪽 일을 해 왔습니다.</p></div>
+<div class="r"><div class="k">세친구 · 스마트푸드 · 경정청구</div><p>세친구에서 자동장부를 기획했고, 스마트푸드에서는 음식점 매출 관리 서비스를 했고, 최근까지 경정청구 콘솔을 맡았습니다.</p></div>
+<div class="r"><div class="k">사장님이 직접 쓰는 서비스</div><p>최근에 한 일은 회계법인 담당자분들이 쓰는 내부 프로그램이었습니다. 그래서 사장님이 직접 쓰는 서비스를 다시 해 보고 싶었습니다.</p></div>
+<div class="r"><div class="k">자료가 한곳에</div><p>이번에 과제를 하면서 캐시노트 세금 홈을 자세히 들여다봤습니다. 사장님 통장, 카드, 홈택스 자료가 이미 한곳에 모여 있어서 세금 쪽에서 해 볼 수 있는 일이 많다고 느꼈습니다.</p></div>
+<div class="r"><div class="k">지원 이유</div><p>제가 해 온 일을 가장 잘 쓸 수 있는 곳이라고 생각해서 지원했습니다.</p></div>
 </div>
 
 <div class="qa" id="b2">
 <h3>이 포지션이 어떤 역할과 성과를 만들어야 한다고 생각합니까? <span class="tag">안내</span></h3>
-<div class="keys"><span>세금 영역</span><span>들어와서 일을 끝내고 나감</span><span>금액만 있고 할 일이 없음</span><span>성과 셋: 처리 · 재방문 · 플러스</span><span>숫자 보고 다시 잡음</span></div>
-<div class="a">
-<p>제가 이해한 이 자리는 캐시노트의 세금 영역을 맡는 역할입니다.</p>
-<p class="first">사장님이 세금 때문에 캐시노트에 들어오고, 들어와서 필요한 일을 실제로 끝내고 나가게 만드는 일이라고 생각합니다.</p>
-<p>지금 세금 홈은 예상 부가세 금액은 보여 주는데, 그걸 보고 <mark>사장님이 무엇을 해야 하는지는 나와 있지 않습니다</mark>. 과제에서 신고 전 점검을 제안한 것도 그 때문입니다.</p>
-<p>성과는 세 가지로 보겠습니다. 사장님이 <mark>점검 항목을 실제로 처리한 비율, 신고철에 다시 들어오는 비율, 그리고 그것이 플러스 멤버십으로 이어지는지</mark>입니다. 다만 내부 지표를 아직 보지 못했기 때문에 들어가서 숫자를 보고 기준을 다시 잡겠습니다.</p>
-</div>
+<div class="r"><div class="k">역할</div><p>제가 이해한 이 자리는 캐시노트의 세금 영역을 맡는 역할입니다. 사장님이 세금 때문에 캐시노트에 들어오고, 들어와서 필요한 일을 실제로 끝내고 나가게 만드는 일이라고 생각합니다.</p></div>
+<div class="r"><div class="k">지금 세금 홈</div><p>지금 세금 홈은 예상 부가세 금액은 보여 주는데, 그걸 보고 사장님이 무엇을 해야 하는지는 나와 있지 않습니다. 과제에서 신고 전 점검을 제안한 것도 그 때문입니다.</p></div>
+<div class="r"><div class="k">성과 세 가지</div><p>성과는 세 가지로 보겠습니다. 사장님이 점검 항목을 실제로 처리한 비율, 신고철에 다시 들어오는 비율, 그리고 그것이 플러스 멤버십으로 이어지는지입니다.</p></div>
+<div class="r"><div class="k">숫자 보고 다시 잡음</div><p>다만 내부 지표를 아직 보지 못했기 때문에 들어가서 숫자를 보고 기준을 다시 잡겠습니다.</p></div>
 </div>
 
 <div class="qa" id="b3">
 <h3>그 과정에서 개인적으로 이루고 싶은 것은 무엇입니까?</h3>
-<div class="keys"><span>사장님이 쓰는 것을 직접 봄</span><span>AI가 사장님 일을 대신 처리</span></div>
-<div class="a">
-<p class="first">제가 기획한 기능을 사장님들이 실제로 쓰는 것을 직접 보고 싶습니다.</p>
-<p>최근에는 회계법인 담당자분들 반응만 들었습니다.</p>
-<p>그리고 <mark>AI가 사장님 일을 대신 처리해 주는 쪽</mark>은 아직 제대로 해 보지 못한 영역이라 여기서 해 보고 싶습니다.</p>
-</div>
+<div class="r"><div class="k">사장님이 쓰는 것을 직접 봄</div><p>제가 기획한 기능을 사장님들이 실제로 쓰는 것을 직접 보고 싶습니다. 최근에는 회계법인 담당자분들 반응만 들었습니다.</p></div>
+<div class="r"><div class="k">AI가 사장님 일을 대신</div><p>그리고 AI가 사장님 일을 대신 처리해 주는 쪽은 아직 제대로 해 보지 못한 영역이라 여기서 해 보고 싶습니다.</p></div>
 </div>
 
 <div class="qa" id="b4">
 <h3>KCD의 일하는 원칙 중 가장 공감되는 것은 무엇입니까? <span class="tag">안내</span></h3>
-<div class="keys"><span>사장님에 대한 공감</span><span>매주 듣고 많이 나온 순서로</span><span>과제: 영역별로 왜 보는지</span><span>후기 650여 건</span><span>결제하라고 했다 → 찾는 것은 무료</span></div>
-<div class="a">
-<p class="first">"사장님에 대한 공감에서 시작한다"에 가장 공감했습니다.</p>
-<p>저도 기능을 정할 때 쓰는 분들 이야기에서 시작합니다. 최근 맡았던 콘솔은 회계법인 팀장님들과 <mark>매주 만나 불편한 점을 듣고, 많이 나온 순서대로</mark> 기능을 만들었습니다. 재계산 누락 알림이나 전자신고 대기열이 그렇게 나왔습니다.</p>
-<p>이번 과제도 같은 방식으로 했습니다. 세금 홈 화면을 영역별로 나눠 <mark>사장님이 그 영역을 왜 보는지부터</mark> 적었고, 최근 1년 앱 후기 650여 건을 주제별로 나눠 봤습니다. 세금을 언급한 불만은 대부분 "환급이 있다고 해서 들어갔더니 결제하라고 했다"는 내용이었고, 그래서 <mark>찾는 것까지는 무료</mark>로 두는 안을 냈습니다.</p>
-</div>
+<div class="r"><div class="k">사장님에 대한 공감</div><p>"사장님에 대한 공감에서 시작한다"에 가장 공감했습니다. 저도 기능을 정할 때 쓰는 분들 이야기에서 시작합니다.</p></div>
+<div class="r"><div class="k">매주 듣고 많이 나온 순서로</div><p>최근 맡았던 콘솔은 회계법인 팀장님들과 매주 만나 불편한 점을 듣고, 많이 나온 순서대로 기능을 만들었습니다. 재계산 누락 알림이나 전자신고 대기열이 그렇게 나왔습니다.</p></div>
+<div class="r"><div class="k">과제 · 영역별로 왜 보는지</div><p>이번 과제도 같은 방식으로 했습니다. 세금 홈 화면을 영역별로 나눠 사장님이 그 영역을 왜 보는지부터 적었습니다.</p></div>
+<div class="r"><div class="k">후기 650여 건 → 찾는 것은 무료</div><p>최근 1년 앱 후기 650여 건을 주제별로 나눠 봤습니다. 세금을 언급한 불만은 대부분 "환급이 있다고 해서 들어갔더니 결제하라고 했다"는 내용이었고, 그래서 찾는 것까지는 무료로 두는 안을 냈습니다.</p></div>
 </div>
 
 <div class="qa" id="b5">
 <h3>입사 후 처음 3개월 동안 무엇을 하고 싶습니까? <span class="tag">안내</span></h3>
-<div class="keys"><span>배우고 준비</span><span>문서</span><span>내부 채널 이슈</span><span>스크럼 참관 · 커피챗</span><span>과제의 가정 확인</span><span>그다음 방향 정리</span></div>
-<div class="a">
-<p class="first">3개월은 배우고 준비하는 데 쓰겠습니다.</p>
-<p>세금 서비스가 그동안 어떻게 만들어져 왔고 지금 어떻게 운영되고 있는지 <mark>문서부터 읽겠습니다</mark>. 슬랙 같은 내부 채널에 올라온 이슈들도 살펴보겠습니다.</p>
-<p>가능하면 진행 중인 <mark>스크럼에 참관하고, 같이 일할 분들과 커피챗</mark>을 하면서 회사가 일하는 방식을 익히겠습니다. 과제에서 제가 가정으로 둔 것들도 실제 화면과 지표로 확인하겠습니다.</p>
-<p>그렇게 <mark>충분히 이해한 다음에 제가 맡을 일의 방향을 정리</mark>해서 말씀드리겠습니다.</p>
-</div>
+<div class="r"><div class="k">배우고 준비</div><p>3개월은 배우고 준비하는 데 쓰겠습니다.</p></div>
+<div class="r"><div class="k">문서 · 내부 채널 이슈</div><p>세금 서비스가 그동안 어떻게 만들어져 왔고 지금 어떻게 운영되고 있는지 문서부터 읽겠습니다. 슬랙 같은 내부 채널에 올라온 이슈들도 살펴보겠습니다.</p></div>
+<div class="r"><div class="k">스크럼 참관 · 커피챗</div><p>가능하면 진행 중인 스크럼에 참관하고, 같이 일할 분들과 커피챗을 하면서 회사가 일하는 방식을 익히겠습니다.</p></div>
+<div class="r"><div class="k">과제의 가정 확인</div><p>과제에서 제가 가정으로 둔 것들도 실제 화면과 지표로 확인하겠습니다.</p></div>
+<div class="r"><div class="k">그다음 방향 정리</div><p>그렇게 충분히 이해한 다음에 제가 맡을 일의 방향을 정리해서 말씀드리겠습니다.</p></div>
 </div>
 
 <div class="qa" id="b6">
 <h3>드릴 질문 <span class="tag">안내</span></h3>
-<div class="a">
-<ol>
-<li>대표님이 보시기에 지금 캐시노트에서 <mark>사장님들이 가장 아쉬워하시는 부분</mark>이 어디인지 궁금합니다.</li>
-<li><mark>새로 합류하는 PM에게 가장 기대하시는 것</mark>이 무엇인지 궁금합니다.</li>
-</ol>
-</div>
+<div class="r"><div class="k">사장님들이 아쉬워하는 부분</div><p>대표님이 보시기에 지금 캐시노트에서 사장님들이 가장 아쉬워하시는 부분이 어디인지 궁금합니다.</p></div>
+<div class="r"><div class="k">새 PM에게 기대하는 것</div><p>새로 합류하는 PM에게 가장 기대하시는 것이 무엇인지 궁금합니다.</p></div>
 </div>
 
-<h2 id="s3">3. 종합 인지능력 · 제품본부장 (18:00)</h2>
+<h2>3. 종합 인지능력 · 제품본부장 (18:00)</h2>
 
 <div class="qa" id="c1">
 <h3>캐시노트를 써 보니, 사장님 입장에서 어디가 가장 불편했습니까? <span class="tag">안내</span></h3>
-<div class="keys"><span>환급 입구 네 군데</span><span>382만 원은 평균</span><span>부가세는 금액만</span></div>
-<div class="a">
-<p class="first">세금 홈에서 환급으로 들어가는 입구가 네 군데였습니다.</p>
-<p>그리고 큰 글씨로 적힌 <mark>382만 원이 제 환급액이 아니라 평균 환급액</mark>이었습니다. 사장님 입장에서는 내가 받을 돈으로 읽힐 수 있다고 봤습니다.</p>
-<p>예상 부가세는 금액만 나오고, <mark>왜 그 금액인지와 줄이려면 무엇을 해야 하는지는 없었습니다</mark>.</p>
-</div>
+<div class="r"><div class="k">환급 입구 네 군데</div><p>세금 홈에서 환급으로 들어가는 입구가 네 군데였습니다.</p></div>
+<div class="r"><div class="k">382만 원은 평균</div><p>큰 글씨로 적힌 382만 원이 제 환급액이 아니라 평균 환급액이었습니다. 사장님 입장에서는 내가 받을 돈으로 읽힐 수 있다고 봤습니다.</p></div>
+<div class="r"><div class="k">부가세는 금액만</div><p>예상 부가세는 금액만 나오고, 왜 그 금액인지와 줄이려면 무엇을 해야 하는지는 없었습니다.</p></div>
 </div>
 
 <div class="qa" id="c2">
 <h3>가장 흥미로웠던 서비스 하나를 고른다면, 어떻게 개선하고 싶습니까? <span class="tag">안내</span></h3>
-<div class="keys"><span>캐시노트 AI</span><span>어떤 데이터를 보는지 보여 줌</span><span>홈에는 환급 1건, AI는 모른다고 함</span><span>아는 것까지는 먼저 짚기</span><span>판단은 세무대리인</span></div>
-<div class="a">
-<p class="first">캐시노트 AI입니다. 답하기 전에 어떤 데이터를 보고 있는지 단계를 보여 주는 점이 좋았습니다.</p>
-<p>사장님이 답을 믿을 근거가 됩니다.</p>
-<p>아쉬웠던 점은 <mark>앱이 이미 가진 정보와 AI의 답이 이어지지 않는</mark> 부분입니다. <span class="c">홈 화면에는 세금환급금 1건이 표시되어 있었는데, AI에게 놓친 환급이 있는지 물으니 확인할 데이터가 없다며 홈택스나 세무사에게 문의하라고 했습니다.</span></p>
-<p>세무 상담으로 보이지 않게 조심하는 것은 맞다고 생각합니다. 다만 환급 건이 있다는 사실, 대상 기간, 필요한 자료처럼 <mark>앱이 이미 알고 있는 내용까지는 AI가 먼저 짚어 주고, 판단은 세무대리인에게</mark> 넘기는 방식으로 개선하고 싶습니다.</p>
-</div>
+<div class="r"><div class="k">캐시노트 AI · 좋았던 점</div><p>캐시노트 AI입니다. 답하기 전에 어떤 데이터를 보고 있는지 단계를 보여 주는 점이 좋았습니다. 사장님이 답을 믿을 근거가 됩니다.</p></div>
+<div class="r"><div class="k">아쉬운 점</div><p><span class="c">아쉬웠던 점은 앱이 이미 가진 정보와 AI의 답이 이어지지 않는 부분입니다. 홈 화면에는 세금환급금 1건이 표시되어 있었는데, AI에게 놓친 환급이 있는지 물으니 확인할 데이터가 없다며 홈택스나 세무사에게 문의하라고 했습니다.</span></p></div>
+<div class="r"><div class="k">개선</div><p>세무 상담으로 보이지 않게 조심하는 것은 맞다고 생각합니다. 다만 환급 건이 있다는 사실, 대상 기간, 필요한 자료처럼 앱이 이미 알고 있는 내용까지는 AI가 먼저 짚어 주고, 판단은 세무대리인에게 넘기는 방식으로 개선하고 싶습니다.</p></div>
 </div>
 
 <div class="qa" id="c3">
 <h3>사장님의 문제를 풀기 위해 데이터는 어떤 역할을 할 수 있습니까? <span class="tag">안내</span></h3>
-<div class="keys"><span>모르고 지나갈 일을 먼저 알림</span><span>스마트푸드 배달 3사 대조</span><span>60분 → 20분</span><span>통장 · 카드 · 홈택스 맞대 보기</span><span>전기 요금 세금계산서</span></div>
-<div class="a">
-<p class="first">사장님이 직접 입력하거나 기억하지 않아도, 모르고 지나갈 일을 먼저 알려 주는 역할이라고 생각합니다.</p>
-<p>스마트푸드에서 배달 3사의 실제 매출을 가져와 수집한 값과 맞대 보고, <mark>차이가 나면 담당자에게 먼저 알리도록</mark> 했습니다. 고객 문의를 받고서야 알던 차이를 먼저 확인하게 됐고, 하루 대조 시간이 <mark>60분에서 20분</mark>으로 줄었습니다.</p>
-<p>캐시노트에는 통장, 카드, 홈택스 자료가 모여 있습니다. 과제에서 제안한 것도 같은 생각입니다. 전기 요금은 통장에서 나가는데 세금계산서가 없는 경우처럼, <mark>자료를 서로 맞대 보면 사장님이 놓친 것을 신고 전에</mark> 알려 드릴 수 있습니다.</p>
-</div>
+<div class="r"><div class="k">모르고 지나갈 일을 먼저 알림</div><p>사장님이 직접 입력하거나 기억하지 않아도, 모르고 지나갈 일을 먼저 알려 주는 역할이라고 생각합니다.</p></div>
+<div class="r"><div class="k">스마트푸드 배달 3사 대조</div><p>스마트푸드에서 배달 3사의 실제 매출을 가져와 수집한 값과 맞대 보고, 차이가 나면 담당자에게 먼저 알리도록 했습니다. 고객 문의를 받고서야 알던 차이를 먼저 확인하게 됐고, 하루 대조 시간이 60분에서 20분으로 줄었습니다.</p></div>
+<div class="r"><div class="k">캐시노트 · 자료 맞대 보기</div><p>캐시노트에는 통장, 카드, 홈택스 자료가 모여 있습니다. 전기 요금은 통장에서 나가는데 세금계산서가 없는 경우처럼, 자료를 서로 맞대 보면 사장님이 놓친 것을 신고 전에 알려 드릴 수 있습니다. 과제에서 제안한 것도 같은 생각입니다.</p></div>
 </div>
 
 <div class="qa" id="c4">
 <h3>사장님이 사업에서 마주하는 순간 중, 가장 풀기 어려운 문제는 무엇이라고 생각합니까? <span class="tag">안내</span></h3>
-<div class="keys"><span>장사는 매일, 결과는 한참 뒤</span><span>입금일이 제각각</span><span>세금은 몇 달 뒤</span><span>지금 쓸 수 있는 돈</span><span>시간을 내지 않아도 미리</span></div>
-<div class="a">
-<p class="first"><span class="c">장사는 매일 하는데 돈과 세금의 결과는 한참 뒤에 한꺼번에 나온다는 점이라고 생각합니다.</span></p>
-<p><span class="c">매출은 카드사와 배달앱마다 입금되는 날이 다르고, 세금은 몇 달 뒤에 나옵니다. 그래서 사장님은 <mark>지금 쓸 수 있는 돈이 얼마인지 알기 어렵습니다</mark>. 세무사사무실에서 일할 때도 신고 때가 되어서야 낼 세금을 알게 되는 사장님이 많았습니다.</span></p>
-<p><span class="c">사장님은 장사하느라 이것을 미리 챙길 시간이 없습니다. 그래서 사장님이 <mark>따로 시간을 내지 않아도 미리 알 수 있게</mark> 해 드리는 것이 가장 어렵고, 가장 필요한 일이라고 생각합니다.</span></p>
-</div>
+<div class="r"><div class="k">장사는 매일, 결과는 한참 뒤</div><p><span class="c">장사는 매일 하는데 돈과 세금의 결과는 한참 뒤에 한꺼번에 나온다는 점이라고 생각합니다.</span></p></div>
+<div class="r"><div class="k">지금 쓸 수 있는 돈</div><p><span class="c">매출은 카드사와 배달앱마다 입금되는 날이 다르고, 세금은 몇 달 뒤에 나옵니다. 그래서 사장님은 지금 쓸 수 있는 돈이 얼마인지 알기 어렵습니다. 세무사사무실에서 일할 때도 신고 때가 되어서야 낼 세금을 알게 되는 사장님이 많았습니다.</span></p></div>
+<div class="r"><div class="k">시간을 내지 않아도 미리</div><p><span class="c">사장님은 장사하느라 이것을 미리 챙길 시간이 없습니다. 그래서 사장님이 따로 시간을 내지 않아도 미리 알 수 있게 해 드리는 것이 가장 어렵고, 가장 필요한 일이라고 생각합니다.</span></p></div>
 </div>
 
 <div class="qa" id="c5">
 <h3>KCD 공동체(결제, POS, 신용평가)가 연결되어 있을 때 어떤 시너지가 생깁니까? <span class="tag">안내</span></h3>
-<div class="keys"><span>처음 생기는 곳에서 바로 받음</span><span>스마트푸드: 기기가 꺼지면 공백</span><span>장부 · 세금의 바탕</span><span>신용평가 → 자금</span><span>한 번만 연결</span></div>
-<div class="a">
-<p class="first">매출 데이터를 밖에서 가져오지 않고, 처음 생기는 곳에서 바로 받을 수 있다는 점이 가장 크다고 생각합니다.</p>
-<p>스마트푸드에서는 매장 POS에 프로그램을 설치해서 매출을 수집했는데, <mark>기기가 꺼지면 그동안의 데이터가 비었습니다</mark>. 그래서 계정 연결 방식으로 바꾸는 일을 했습니다. 결제와 POS가 같은 공동체 안에 있으면 그런 공백 없이 정확한 매출이 들어옵니다.</p>
-<p>그 데이터가 장부와 세금 계산의 바탕이 되고, 신용평가로 이어지면 사장님이 자금을 구할 때도 도움이 됩니다. 사장님 입장에서는 <mark>한 번 연결해 두면 여러 곳에서 같은 자료를 다시 내지 않아도</mark> 됩니다.</p>
-</div>
+<div class="r"><div class="k">처음 생기는 곳에서 바로 받음</div><p>매출 데이터를 밖에서 가져오지 않고, 처음 생기는 곳에서 바로 받을 수 있다는 점이 가장 크다고 생각합니다.</p></div>
+<div class="r"><div class="k">스마트푸드 · 기기가 꺼지면 공백</div><p>스마트푸드에서는 매장 POS에 프로그램을 설치해서 매출을 수집했는데, 기기가 꺼지면 그동안의 데이터가 비었습니다. 그래서 계정 연결 방식으로 바꾸는 일을 했습니다. 결제와 POS가 같은 공동체 안에 있으면 그런 공백 없이 정확한 매출이 들어옵니다.</p></div>
+<div class="r"><div class="k">장부 · 세금 → 신용평가</div><p>그 데이터가 장부와 세금 계산의 바탕이 되고, 신용평가로 이어지면 사장님이 자금을 구할 때도 도움이 됩니다.</p></div>
+<div class="r"><div class="k">한 번만 연결</div><p>사장님 입장에서는 한 번 연결해 두면 여러 곳에서 같은 자료를 다시 내지 않아도 됩니다.</p></div>
 </div>
 
 <div class="qa" id="c6">
 <h3>본인의 약점은 무엇입니까?</h3>
-<div class="keys"><span>최근은 내부 콘솔</span><span>앱 지표를 직접 운영한 경험이 적음</span><span>입사하면 지표부터</span></div>
-<div class="a">
-<p class="first"><span class="c">최근에는 회계법인이 쓰는 내부 콘솔을 맡아 왔기 때문에, 사장님이 직접 쓰는 앱에서 <mark>재방문이나 구독 전환 같은 지표를 직접 운영해 본 경험이 최근에는 적습니다</mark>. 그래서 입사하면 그 지표부터 보려고 합니다.</span></p>
-</div>
+<div class="r"><div class="k">앱 지표 운영 경험</div><p><span class="c">최근에는 회계법인이 쓰는 내부 콘솔을 맡아 왔기 때문에, 사장님이 직접 쓰는 앱에서 재방문이나 구독 전환 같은 지표를 직접 운영해 본 경험이 최근에는 적습니다.</span></p></div>
+<div class="r"><div class="k">입사하면 지표부터</div><p><span class="c">그래서 입사하면 그 지표부터 보려고 합니다.</span></p></div>
 </div>
 
 <div class="qa" id="c7">
 <h3>과제에서 왜 9개 항목으로 한정했습니까? <span class="tag">랩업</span></h3>
-<div class="keys"><span>9개가 전부는 아님</span><span>이미 가진 자료로 찾을 수 있는 대표</span><span>가능한지 · 쓸모 있는지 1차 확인</span><span>이후 확장</span><span>건수와 금액 보고 순서</span></div>
-<div class="a">
-<p class="first">랩업 때 말씀드린 것처럼 9개가 전부라는 뜻은 아닙니다.</p>
-<p>캐시노트가 <mark>이미 가진 통장, 카드, 홈택스 자료만으로 찾을 수 있는 것 가운데 대표적인 것</mark>을 골랐습니다.</p>
-<p>이번 과제에서는 이런 방식이 <mark>가능한지, 사장님께 쓸모가 있는지를 먼저 보는 것</mark>이 목적이었습니다. 가능하다고 확인되면 이것을 바탕으로 항목을 넓혀 가면 됩니다. 무엇부터 넓힐지는 실제 건수와 금액을 보고 정하겠습니다.</p>
-</div>
+<div class="r"><div class="k">9개가 전부는 아님</div><p>랩업 때 말씀드린 것처럼 9개가 전부라는 뜻은 아닙니다.</p></div>
+<div class="r"><div class="k">이미 가진 자료로 찾는 대표 항목</div><p>캐시노트가 이미 가진 통장, 카드, 홈택스 자료만으로 찾을 수 있는 것 가운데 대표적인 것을 골랐습니다.</p></div>
+<div class="r"><div class="k">가능한지 · 쓸모 있는지 먼저</div><p>이번 과제에서는 이런 방식이 가능한지, 사장님께 쓸모가 있는지를 먼저 보는 것이 목적이었습니다.</p></div>
+<div class="r"><div class="k">이후 확장</div><p>가능하다고 확인되면 이것을 바탕으로 항목을 넓혀 가면 됩니다. 무엇부터 넓힐지는 실제 건수와 금액을 보고 정하겠습니다.</p></div>
 </div>
 
 <div class="qa" id="c8">
 <h3>"판정하지 않는다"고 하면서 "약 12만 7천 원 덜 낼 수 있어요"라고 쓴 이유는 무엇입니까? <span class="tag">예상</span></h3>
-<div class="keys"><span>표현이 앞섰음</span><span>조건을 붙여야</span><span>세무 · 법무 확인</span></div>
-<div class="a">
-<p class="first">그 문구는 표현이 앞섰습니다.</p>
-<p>캐시노트가 공제 여부를 판정하지 않는다는 원칙에 맞추려면 "<mark>확인하신 건이 공제 대상이면</mark> 이만큼 줄어듭니다"처럼 조건을 붙여야 합니다. 실제 문구는 세무와 법무 확인을 받아 정하겠습니다.</p>
-</div>
+<div class="r"><div class="k">표현이 앞섰음</div><p>그 문구는 표현이 앞섰습니다.</p></div>
+<div class="r"><div class="k">조건을 붙여야</div><p>캐시노트가 공제 여부를 판정하지 않는다는 원칙에 맞추려면 "확인하신 건이 공제 대상이면 이만큼 줄어듭니다"처럼 조건을 붙여야 합니다.</p></div>
+<div class="r"><div class="k">세무 · 법무 확인</div><p>실제 문구는 세무와 법무 확인을 받아 정하겠습니다.</p></div>
 </div>
 
 <div class="qa" id="c9">
 <h3>계산을 규칙이 한다면 AI는 왜 필요합니까? <span class="tag">예상</span></h3>
-<div class="keys"><span>계산은 규칙</span><span>AI는 무엇부터 물을지 · 쉬운 설명</span><span>틀리면 사장님이 가산세</span></div>
-<div class="a">
-<p class="first">계산은 규칙으로 합니다. AI는 애매한 거래 가운데 무엇부터 사장님께 여쭤볼지 고르고, 왜 여쭤보는지를 쉬운 말로 설명하는 데 씁니다.</p>
-<p>세금 금액을 AI가 만들면 <mark>틀렸을 때 사장님이 가산세를 내기 때문에</mark> 그렇게 나눴습니다. 규칙만으로 되는 항목에는 AI를 쓰지 않습니다.</p>
-</div>
+<div class="r"><div class="k">계산은 규칙</div><p>계산은 규칙으로 합니다.</p></div>
+<div class="r"><div class="k">AI는 묻는 순서 · 쉬운 설명</div><p>AI는 애매한 거래 가운데 무엇부터 사장님께 여쭤볼지 고르고, 왜 여쭤보는지를 쉬운 말로 설명하는 데 씁니다.</p></div>
+<div class="r"><div class="k">틀리면 사장님이 가산세</div><p>세금 금액을 AI가 만들면 틀렸을 때 사장님이 가산세를 내기 때문에 그렇게 나눴습니다. 규칙만으로 되는 항목에는 AI를 쓰지 않습니다.</p></div>
 </div>
 
 <div class="qa" id="c10">
 <h3>부가세 신고는 1년에 두 번인데 매달 들어올 이유가 됩니까? <span class="tag">예상</span></h3>
-<div class="keys"><span>아직 가정</span><span>출금 · 세금계산서는 매달 쌓임</span><span>시범 운영에서 확인</span><span>낮으면 신고철 중심</span></div>
-<div class="a">
-<p class="first">이 부분은 아직 확인하지 못한 가정입니다.</p>
-<p><mark>출금과 세금계산서는 매달 쌓이기 때문에</mark> 매달 확인할 거리는 생깁니다. 다만 사장님이 실제로 매달 들어오실지는 시범 운영에서 봐야 합니다. <mark>평달 이용이 낮으면 신고철 중심 기능으로</mark> 가져가는 것이 맞다고 생각합니다.</p>
-</div>
+<div class="r"><div class="k">아직 가정</div><p>이 부분은 아직 확인하지 못한 가정입니다.</p></div>
+<div class="r"><div class="k">매달 쌓이는 것</div><p>출금과 세금계산서는 매달 쌓이기 때문에 매달 확인할 거리는 생깁니다.</p></div>
+<div class="r"><div class="k">시범 운영에서 확인</div><p>다만 사장님이 실제로 매달 들어오실지는 시범 운영에서 봐야 합니다. 평달 이용이 낮으면 신고철 중심 기능으로 가져가는 것이 맞다고 생각합니다.</p></div>
 </div>
 
 <div class="qa" id="c11">
 <h3>처리율 "절반 이상"이라는 기준의 근거는 무엇입니까? <span class="tag">예상</span></h3>
-<div class="keys"><span>시작점으로 둔 가정</span><span>내부 숫자를 못 봄</span><span>첫 결과 보고 다시</span></div>
-<div class="a">
-<p class="first">시작점으로 둔 가정입니다.</p>
-<p>근거가 될 내부 숫자를 보지 못했습니다. <mark>시범 운영 첫 결과를 보고 기준을 다시</mark> 잡겠습니다.</p>
-</div>
+<div class="r"><div class="k">시작점으로 둔 가정</div><p>시작점으로 둔 가정입니다. 근거가 될 내부 숫자를 보지 못했습니다.</p></div>
+<div class="r"><div class="k">첫 결과 보고 다시</div><p>시범 운영 첫 결과를 보고 기준을 다시 잡겠습니다.</p></div>
 </div>
 
 <div class="qa" id="c12">
 <h3>무료에서 다 보여 주면 플러스 멤버십은 누가 씁니까? <span class="tag">예상</span></h3>
-<div class="keys"><span>후기: 결제하라고 했다</span><span>찾는 것까지 무료</span><span>플러스: 1년 효과 · 장부 추계 비교 · 신고 자료</span><span>전환 숫자 보고 조정</span></div>
-<div class="a">
-<p>후기에서 세금 관련 불만이 대부분 "들어갔더니 결제하라고 했다"였습니다.</p>
-<p class="first">그래서 놓친 항목을 찾는 것까지는 무료로 두었습니다.</p>
-<p><mark>1년 효과 계산, 장부와 추계 비교, 신고 자료 정리는 플러스</mark>로 두었습니다. 이 경계는 실제 전환 숫자를 보고 조정해야 합니다.</p>
-</div>
+<div class="r"><div class="k">후기 · 결제하라고 했다</div><p>후기에서 세금 관련 불만이 대부분 "들어갔더니 결제하라고 했다"였습니다.</p></div>
+<div class="r"><div class="k">찾는 것까지 무료</div><p>그래서 놓친 항목을 찾는 것까지는 무료로 두었습니다.</p></div>
+<div class="r"><div class="k">플러스에 둔 것</div><p>1년 효과 계산, 장부와 추계 비교, 신고 자료 정리는 플러스로 두었습니다.</p></div>
+<div class="r"><div class="k">숫자 보고 조정</div><p>이 경계는 실제 전환 숫자를 보고 조정해야 합니다.</p></div>
 </div>
 
 <div class="qa" id="c13">
 <h3>과제를 다시 한다면 무엇을 다르게 하겠습니까? <span class="tag">예상</span></h3>
-<div class="keys"><span>사장님을 직접 만남</span><span>화면 · 후기 · 법령으로만 봄</span><span>세금 메뉴 안쪽은 못 봄</span><span>확인 필요 표시</span></div>
-<div class="a">
-<p class="first">사장님 몇 분을 직접 만나 여쭤봤을 것입니다.</p>
-<p>이번에는 화면, 후기, 법령 원문으로만 봤고 <mark>세금 메뉴 안쪽은 권한 때문에 보지 못했습니다</mark>. 그래서 확인이 필요한 항목은 문서에 따로 표시해 두었습니다.</p>
-</div>
+<div class="r"><div class="k">사장님을 직접 만남</div><p>사장님 몇 분을 직접 만나 여쭤봤을 것입니다.</p></div>
+<div class="r"><div class="k">이번에 본 것 · 못 본 것</div><p>이번에는 화면, 후기, 법령 원문으로만 봤고 세금 메뉴 안쪽은 권한 때문에 보지 못했습니다. 그래서 확인이 필요한 항목은 문서에 따로 표시해 두었습니다.</p></div>
 </div>
 
 <div class="qa" id="c14">
 <h3>정보가 부족한 문제는 어떻게 풉니까? <span class="tag">예상</span></h3>
-<div class="keys"><span>누가 어떤 상황에서</span><span>안 되는 부분은 가정으로 밝힘</span><span>확인 · 원문 · 가정 · 확인 필요로 나눔</span></div>
-<div class="a">
-<p class="first">먼저 누가 어떤 상황에서 겪는 문제인지 확인합니다.</p>
-<p>확인이 안 되는 부분은 <mark>가정으로 두고, 가정이라고 밝힙니다</mark>. 이번 과제에서도 직접 확인한 것, 법령 원문을 본 것, 가정, 확인이 필요한 것을 나눠 적었습니다.</p>
-</div>
+<div class="r"><div class="k">누가 어떤 상황에서</div><p>먼저 누가 어떤 상황에서 겪는 문제인지 확인합니다.</p></div>
+<div class="r"><div class="k">가정이라고 밝힘</div><p>확인이 안 되는 부분은 가정으로 두고, 가정이라고 밝힙니다.</p></div>
+<div class="r"><div class="k">과제에서도 나눠 적음</div><p>이번 과제에서도 직접 확인한 것, 법령 원문을 본 것, 가정, 확인이 필요한 것을 나눠 적었습니다.</p></div>
 </div>
 
 <div class="qa" id="c15">
 <h3>드릴 질문 <span class="tag">안내</span></h3>
-<div class="a"><p>세금 영역에서 <mark>직접 만들 것과 제휴로 갈 것</mark>을 어떤 기준으로 나누고 계신지 궁금합니다.</p></div>
+<div class="r"><div class="k">직접 만들 것과 제휴</div><p>세금 영역에서 직접 만들 것과 제휴로 갈 것을 어떤 기준으로 나누고 계신지 궁금합니다.</p></div>
 </div>
 
 </main>
